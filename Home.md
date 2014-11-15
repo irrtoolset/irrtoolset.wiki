@@ -30,5 +30,5 @@ There's a discussion mailing list at irrtoolset@lists.isc.org
 
 # Other Pages
 
- * [History of IRRToolSet](IRRToolSetHistory)
+ * [History of IRRToolSet](History of IRRToolSet)
  * [OldTools](OldTools) - tools no longer supported
