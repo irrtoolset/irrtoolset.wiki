@@ -6,7 +6,7 @@ The goal of the IRRToolSet is to make routing information more convenient and us
 
 # Getting Started
 
- * [IRRToolSet Download and Installation](IRRToolSet Installation)
+ * [IRRToolSet Download and Installation](installation)
  * [RPSL Tutorials and Documentation](tutorials)
 
 # Tools
