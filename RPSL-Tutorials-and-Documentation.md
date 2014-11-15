@@ -6,7 +6,7 @@ Here are some links with information about RPSL.
 
 This tutorial introduces the Internet Routing Registry (IRR), the Routing Policy Specification Language (RPSL) and the RtConfig tool:
 
- * [BGP Configuration from the IRR](http://www.foobar.org/~nick/BGPfromIRR.pdf) by Cengiz Alaettinoglu
+ * [BGP Configuration from the IRR](http://www.foobar.org/~nick/rpsl/BGPfromIRR.pdf) by Cengiz Alaettinoglu
 
 The [RIPE NCC](https://www.ripe.net/) gives training on routing registries:
 
@@ -18,9 +18,9 @@ Other RPSL presentations:
 
  * [Configuring Routers with RPSL](http://www.mrp.net/presentations/RPSL_configure_routers.pdf) by Mark Prior
 
- * [RPSL Tutorial](http://www.foobar.org/~nick/RPSL-Tut.pdf) delivered by Ambrose Magee at the APNIC-12 meeting:
+ * [RPSL Tutorial](http://www.foobar.org/~nick/rpsl/RPSL-Tut.pdf) delivered by Ambrose Magee at the APNIC-12 meeting:
 
- * [Practical Advice on Using IRR](http://www.foobar.org/~nick/rpsl-advice.pdf), by Curtis Villamizar
+ * [Practical Advice on Using IRR](http://www.foobar.org/~nick/rpsl/rpsl-advice.pdf), by Curtis Villamizar
 
 # RPSL Standards Documents
 
