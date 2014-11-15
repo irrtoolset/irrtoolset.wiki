@@ -17,7 +17,7 @@ The goal of the IRRToolSet is to make routing information more convenient and us
 
 # Documentation and Tips
 
- * [HOWTO Make an IPv6 Filter](IPv6FilterHowto)
+ * [How to Make an IPv6 Filter](How to Make an IPv6 Filter)
 
 # Support and Discussion
 
