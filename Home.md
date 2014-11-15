@@ -26,7 +26,7 @@ There's a discussion mailing list at irrtoolset@lists.isc.org
 # Development
 
   * [Development Policies](DevelopmentPolicies)
-  * [Documentation of some of the internal APIs](ApiDocumentation)
+  * [Documentation of some of the internal APIs](API Documentation)
 
 # Other Pages
 
