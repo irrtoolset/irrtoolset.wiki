@@ -1,6 +1,6 @@
 # History of IRRToolSet
 
-The Internet Routing Registry Toolset (IRRToolSet) project originated at the USC Information Sciences Institute, where it was developed in 1997-2001 as part of the Routing Arbiter ToolSet (RAToolSet) project.
+The Internet Routing Registry Toolset (IRRToolSet) project originated at the USC Information Sciences Institute, where it was developed in 1992-2001 as part of the Routing Arbiter ToolSet (RAToolSet) project.
 
 Since the RAToolSet was no longer developed by ISI but is used worldwide, the RIPE NCC proposed to migrate this project to the RIPE NCC in order to continue its development and support. The original name of the project was preserved during the transition process, but was later changed to IRRToolSet since the tools were no longer part of the now-ended Routing Arbiter project.
 
