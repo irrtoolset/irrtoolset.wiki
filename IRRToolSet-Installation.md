@@ -6,21 +6,24 @@ IRRToolSet is part of the standard package set for Debian, Ubuntu, FreeBSD and M
 
 ## Source download 
 
-Releases can be found on the ISC FTP site:
+Releases can be found on Github:
 
-    ftp://ftp.isc.org/isc/IRRToolSet/
+    https://github.com/irrtoolset/irrtoolset/releases
 
 The following compilation steps should work:
 
+      # autoreconf -i
       # ./configure
       # make
       # make install
+
+Please see the platform specific build notes for platform dependencies.
 
 ## IRRToolSet development
 
 The IRRToolSet source tree is hosted on github.com/irrtoolset/irrtoolset. You can download and compile the source using:
 
-    % git clone https://github.com/irrtoolset/irrtoolset.git
+    % git clone git@github.com:irrtoolset/irrtoolset.git
     % cd irrtoolset
     % libtoolize
     % autoreconf -i
@@ -35,15 +38,12 @@ Some of the Mac development tools are slightly dated and have problems.  It is n
 
 ### Debian / Ubuntu
 
-Would recommend the following:
+We would recommend the following:
 
-    apt-get install build-essential libtool git bison flex libreadline-dev autoconf automake
+    # apt-get install build-essential libtool git bison flex libreadline-dev autoconf automake
 
-## Solaris 11
+### FreeBSD
 
-irrtoolset compiles correctly when using OpenCSW tools. You'll need to change your shell PATH variable to select the correct GCC version in /opt/csw; otherwise, both GCC and GNU ld will get very confused.
+IRRToolSet will build on a FreeBSD system with the following packages installed:
 
-If you're using gcc4, then you will need to issue the following commands before running configure:
-
-    $ export CXXFLAGS=-R/opt/csw/gcc4/lib
-    $ export CFLAGS=-R/opt/csw/gcc4/lib
+    # pkg install bison gmake libtool autoconf automake
