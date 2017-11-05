@@ -7,11 +7,10 @@ Where possible, IRRToolSet will be supported on the latest versions of:
  * Debian / Ubuntu
  * FreeBSD
  * Mac OS/X
- * Solaris
 
 ## Hosting
 
-IRRToolSet is hosted on Github, so the usual Github bug reporting and development workflow stuff apply.  Pull requests will be honoured if they make sense.
+IRRToolSet is hosted on Github, so the usual Github bug reporting and development workflow policies apply.  Pull requests will be honoured if they make sense.
 
 ## Releases
 
